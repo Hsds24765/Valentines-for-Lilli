@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Valentine’s Day Lilli ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root {
+      --bg: #fff0f5;
+      --primary: #ff4b7d;
+      --primary-dark: #d93663;
+      --accent: #ffd1e3;
+      --text: #3b1f2b;
+      --card-bg: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #ffe4f1 0, #fff0f5 40%, #ffffff 100%);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(10px);
+      background: rgba(255, 240, 245, 0.85);
+      border-bottom: 1px solid rgba(255, 182, 193, 0.4);
+    }
+
+    .nav {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--primary);
+      letter-spacing: 0.05em;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .logo span {
+      font-size: 1.3rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      padding: 0.25rem 0.5rem;
+      border-radius: 999px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .nav-links a:hover {
+      background: var(--primary);
+      color: white;
+    }
+
+    .hero {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 3.5rem 1.25rem 3rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+
+    .hero-text h1 {
+      font-size: clamp(2.4rem, 4vw, 3.2rem);
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-text h1 span {
+      color: var(--primary);
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      max-width: 28rem;
+      margin-bottom: 1.5rem;
+      opacity: 0.9;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero-buttons {
+        justify-content: center;
+      }
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 0.6rem 1.4rem;
+      border: none;
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.2s, color 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 10px 20px rgba(255, 75, 125, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 26px rgba(255, 75, 125, 0.45);
+      background: var(--primary-dark);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.8);
+      color: var(--primary);
+      border: 1px solid rgba(255, 182, 193, 0.8);
+    }
+
+    .btn-ghost:hover {
+      background: var(--accent);
+    }
+
+    .hero-note {
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 24px;
+      padding: 1.75rem 1.5rem;
+      box-shadow: 0 18px 40px rgba(255, 105, 180, 0.25);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "♥";
+      position: absolute;
+      font-size: 5rem;
+      color: rgba(255, 192, 203, 0.35);
+      top: -1.5rem;
+      right: -0.5rem;
+      transform: rotate(-15deg);
+    }
+
+    .heart-pulse {
+      font-size: 2.4rem;
+      display: inline-block;
+      animation: beat 1s infinite;
+      margin-bottom: 0.5rem;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.6rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      font-size: 0.95rem;
+      opacity: 0.8;
+      margin-bottom: 1.75rem;
+    }
+
+    .letter {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 20px;
+      padding: 1.75rem 1.5rem;
+      box-shadow: 0 12px 30px rgba(255, 182, 193, 0.35);
+      border: 1px solid rgba(255, 182, 193, 0.7);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .letter-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .letter-date {
+      font-size: 0.85rem;
+      opacity: 0.7;
+      margin-bottom: 0.75rem;
+    }
+
+    .letter-body {
+      font-size: 0.98rem;
+      margin-bottom: 1.25rem;
+      white-space: pre-line;
+    }
+
+    .letter-signoff {
+      font-size: 0.95rem;
+      font-style: italic;
+      text-align: right;
+    }
+
+    .memories-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+    }
+
+    .memory-card {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 18px;
+      padding: 1rem;
+      box-shadow: 0 10px 24px rgba(255, 182, 193, 0.3);
+      border: 1px solid rgba(255, 182, 193, 0.7);
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .memory-tag {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      opacity: 0.9;
+    }
+
+    .memory-title {
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+
+    .memory-text {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    .memory-date {
+      font-size: 0.8rem;
+      opacity: 0.7;
+      margin-top: 0.25rem;
+    }
+
+    .memory-emoji {
+      position: absolute;
+      right: 0.6rem;
+      bottom: 0.4rem;
+      font-size: 1.4rem;
+      opacity: 0.8;
+    }
+
+    .timeline {
+      position: relative;
+      margin-top: 1.5rem;
+      padding-left: 1.5rem;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 0.4rem;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--primary), transparent);
+      opacity: 0.6;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 1.25rem;
+      padding-left: 0.75rem;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -0.05rem;
+      top: 0.25rem;
+      width: 0.6rem;
+      height: 0.6rem;
+      border-radius: 999px;
+      background: white;
+      border: 2px solid var(--primary);
+      box-shadow: 0 0 0 4px rgba(255, 182, 193, 0.4);
+    }
+
+    .timeline-title {
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+
+    .timeline-date {
+      font-size: 0.8rem;
+      opacity: 0.7;
+      margin-bottom: 0.15rem;
+    }
+
+    .timeline-text {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    .surprise {
+      text-align: center;
+    }
+
+    .surprise-text {
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+      opacity: 0.9;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 50;
+    }
+
+    .modal {
+      background: #fff;
+      border-radius: 20px;
+      max-width: 360px;
+      width: 90%;
+      padding: 1.75rem 1.5rem 1.4rem;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+      text-align: center;
+      position: relative;
+    }
+
+    .modal-heart {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+      animation: beat 1s infinite;
+    }
+
+    .modal-title {
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      color: var(--primary-dark);
+    }
+
+    .modal-body {
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .modal-close {
+      margin-top: 0.25rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      padding: 1.5rem 1.25rem 2rem;
+      color: rgba(0, 0, 0, 0.55);
+    }
+
+    footer span {
+      color: var(--primary);
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="logo">
+      <span>❤️</span> Harry & Lilli
+    </div>
+    <div class="nav-links">
+      <a href="#letter">Letter</a>
+      <a href="#memories">Memories</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#surprise">Surprise</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text fade-in">
+      <h1>Happy Valentine’s Day, <span>Lilli</span> 💌</h1>
+      <p class="hero-subtitle">
+        This little corner of the internet is just for you — a place filled with our memories, my words, and my heart.
+      </p>
+      <div class="hero-buttons">
+        <button class="btn btn-primary" onclick="scrollToSection('letter')">
+          Read my love letter 💖
+        </button>
+        <button class="btn btn-ghost" onclick="scrollToSection('memories')">
+          Revisit our memories 📸
+        </button>
+      </div>
+      <p class="hero-note">
+        Best viewed with a smile, warm drink, and maybe my hand in yours.
+      </p>
+    </div>
+
+    <div class="hero-card fade-in">
+      <div class="heart-pulse">💗</div>
+      <div class="hero-card-title">You are my favourite “what if” come true.</div>
+      <p class="hero-card-body">
+        If I could choose again, in every universe, in every lifetime, I’d still find my way back to you.
+      </p>
+      <p class="hero-card-footer">
+        Today is just an excuse to say it louder: I love you. A lot.
+      </p>
+    </div>
+  </section>
+
+  <section id="letter" class="fade-in">
+    <h2 class="section-title">A letter from my heart</h2>
+    <p class="section-subtitle">Because some things deserve more than a text message.</p>
+
+    <article class="letter">
+      <div class="letter-inner">
+        <div class="letter-date">Valentine’s Day • With all my love</div>
+        <div class="letter-body">
+Dear Lilli,
+
+I’ve tried a hundred times to find the perfect words, and every time I come back to the same simple truth: you make my world softer, brighter, and so much more alive.
+
+It’s in the way you laugh, the way you listen, the way you somehow make even the ordinary days feel like they’re worth remembering. You turn small moments into favourite memories without even trying.
+
+Thank you for your patience, your kindness, your silliness, and your heart. Thank you for choosing me — on the easy days and the hard ones too.
+
+Since the 27th of July 2025, you’ve changed my life in ways I never expected but always hoped for. You’ve become my safe place, my joy, and the person I want to share every tomorrow with.
+
+I don’t know exactly where life will take us, but I do know this: as long as I get to walk it with you, I’m already home.
+
+Happy Valentine’s Day, my love.
+        </div>
+        <div class="letter-signoff">
+          Always yours,<br />
+          Harry ❤️
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- UPDATED MEMORIES SECTION -->
+  <section id="memories" class="fade-in">
+    <h2 class="section-title">Little snapshots of us</h2>
+    <p class="section-subtitle">Some of the many moments I never want to forget.</p>
+
+    <div class="memories-grid">
+
+      <div class="memory-card">
+        <div class="memory-tag">Realisation</div>
+        <div class="memory-title">The day you lay on my lap</div>
+        <div class="memory-text">
+          That moment changed everything for me. The second you rested your head on my lap, something clicked — I knew I liked you, more than I had ever admitted to myself before.
+        </div>
+        <div class="memory-date">A quiet moment that meant everything</div>
+        <div class="memory-emoji">💞</div>
+      </div>
+
+      <div class="memory-card">
+        <div class="memory-tag">Holidays</div>
+        <div class="memory-title">Christmas & New Year together</div>
+        <div class="memory-text">
+          Spending Christmas and New Year with you wasn’t just special — it was the best time I’ve ever had. Every moment felt warm, easy, and exactly where I wanted to be.
+        </div>
+        <div class="memory-date">My favourite holiday ever</div>
+        <div class="memory-emoji">🎄</div>
+      </div>
+
+      <div class="memory-card">
+        <div class="memory-tag">Us</div>
+        <div class="memory-title">Becoming “Harry & Lilli”</div>
+        <div class="memory-text">
+          Since the 27th of July 2025, everything has felt different in the best way. You’ve made my life brighter just
